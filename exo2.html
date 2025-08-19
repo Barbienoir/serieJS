@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- vérifie si une chaine est un palindrome -->
+     <script>
+        function palindrome(str){
+
+           let strMin = str.toLowerCase();
+           if ((strMin.split('').reverse().join('')) === strMin){
+            console.log('cest un palindrome');
+           }
+           else
+           {
+            console.log('cest pas un palindrome');
+
+           }
+        }
+        
+        palindrome("Kayak")
+     </script>
+</body>
+</html>
